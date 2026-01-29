@@ -1,0 +1,29 @@
+{
+  "agent_name": "Marketing Automation Agent",
+  "agent_id": "697b528dbc6eb6293f552ab0",
+  "test_message": "Create a newsletter campaign with subject 'Weekly Product Updates - January 2026' for list ID ml_2026_subscribers. Include a preview text 'Check out our latest features and improvements'",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-29T12:29:57.719984",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "action_taken": "Attempted to create a regular email campaign for the list ID ml_2026_subscribers with the given subject and preview text.",
+      "mailchimp_operation": "campaign_creation",
+      "details": {
+        "campaign_id": null,
+        "list_id": "ml_2026_subscribers",
+        "member_email": null,
+        "folder_id": null,
+        "merge_field_id": null
+      },
+      "summary": "There was an error executing the campaign creation operation in Mailchimp. The necessary Mailchimp tool for adding a campaign was not found in the available provider."
+    },
+    "metadata": {
+      "agent_name": "Marketing Automation Agent",
+      "timestamp": "2024-06-09T20:44:46Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"action_taken\": \"Attempted to create a regular email campaign for the list ID ml_2026_subscribers with the given subject and preview text.\",\n    \"mailchimp_operation\": \"campaign_creation\",\n    \"details\": {\n      \"campaign_id\": null,\n      \"list_id\": \"ml_2026_subscribers\",\n      \"member_email\": null,\n      \"folder_id\": null,\n      \"merge_field_id\": null\n    },\n    \"summary\": \"There was an error executing the campaign creation operation in Mailchimp. The necessary Mailchimp tool for adding a campaign was not found in the available provider.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Marketing Automation Agent\",\n    \"timestamp\": \"2024-06-09T20:44:46Z\"\n  }\n}"
+}

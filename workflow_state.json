@@ -1,0 +1,16 @@
+{
+  "workflow_created": true,
+  "agents_created": [
+    {
+      "agent_name": "Marketing Automation Agent",
+      "agent_id": "697b528dbc6eb6293f552ab0",
+      "status": "completed",
+      "response_schema_saved": true
+    }
+  ],
+  "total_agents": 1,
+  "completed_agents": 1,
+  "pending_agents": 0,
+  "workflow_type": "single_agent",
+  "last_updated": "2026-01-29T00:00:00Z"
+}

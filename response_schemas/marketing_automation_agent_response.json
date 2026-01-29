@@ -1,0 +1,66 @@
+{
+  "agent_name": "Marketing Automation Agent",
+  "agent_id": "697b528dbc6eb6293f552ab0",
+  "agent_purpose": "assistant",
+  "description": "Handles all Mailchimp operations including campaign creation, audience management, list segmentation, and analytics retrieval",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "action_taken": "string",
+      "mailchimp_operation": "string",
+      "details": {
+        "campaign_id": "string",
+        "list_id": "string",
+        "member_email": "string",
+        "folder_id": "string",
+        "merge_field_id": "string"
+      },
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "action_taken": "No Mailchimp operation was performed because the request was not a specific task.",
+      "mailchimp_operation": "none",
+      "details": {
+        "campaign_id": "",
+        "list_id": "",
+        "member_email": "",
+        "folder_id": "",
+        "merge_field_id": ""
+      },
+      "summary": "A sample response was requested, but no actual Mailchimp operation was executed. Please provide a specific task (e.g., create a campaign, add a list member, create a folder, or add a merge field) for a full example."
+    },
+    "metadata": {
+      "agent_name": "Marketing Automation Agent",
+      "timestamp": "2023-11-27T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T12:30:07.356654",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "action_taken": "No Mailchimp operation was performed because the request was not a specific task.",
+      "mailchimp_operation": "none",
+      "details": {
+        "campaign_id": "",
+        "list_id": "",
+        "member_email": "",
+        "folder_id": "",
+        "merge_field_id": ""
+      },
+      "summary": "A sample response was requested, but no actual Mailchimp operation was executed. Please provide a specific task (e.g., create a campaign, add a list member, create a folder, or add a merge field) for a full example."
+    },
+    "metadata": {
+      "agent_name": "Marketing Automation Agent",
+      "timestamp": "2023-11-27T12:00:00Z"
+    }
+  }
+}
